@@ -1,0 +1,6 @@
+faixa_entrega,pedidos,pct_pedidos,nota_media,pct_notas_ruins
+1. Uma semana ou mais adiantado,75487,79.0,4.31,9.0
+2. No prazo,13695,14.3,4.17,10.7
+3. 1 a 3 dias de atraso,1851,1.9,3.29,32.1
+4. 4 a 7 dias de atraso,1748,1.8,2.1,67.7
+5. Mais de 7 dias de atraso,2779,2.9,1.7,79.3

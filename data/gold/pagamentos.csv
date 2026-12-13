@@ -1,0 +1,5 @@
+tipo_pagamento,pedidos,pct_pedidos,ticket_medio,parcelas_media
+credit_card,73888,75.5,166.55,3.5
+boleto,19477,19.9,144.65,1.0
+voucher,3028,3.1,114.92,1.0
+debit_card,1512,1.5,140.33,1.0
